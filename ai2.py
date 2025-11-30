@@ -21,7 +21,3 @@ for i, n in zip(ans,range(6)):
     axs[n//3, n%3].barh(ans[i].index,ans[i].values)
     axs[n//3, n%3].set_title(i)
 plt.show()
-
-
-
-
